@@ -23,6 +23,7 @@
 <!-- noticias:inicio -->
 ## Actualidad del AI Act
 - [Todas las noticias](https://jacobruiz.es/noticias): una noticia comentada cada semana sobre el Reglamento europeo de IA.
+- [Las reglas europeas del sandbox de IA entran en vigor el 1 de diciembre. Gratis para pymes, pero no para todas](https://jacobruiz.es/noticias/sandbox-ia-reglas-europeas-pymes) (2026-11-30)
 - [Bruselas enseña la plantilla para evaluar el impacto de la IA en los derechos fundamentales. Quién la rellena](https://jacobruiz.es/noticias/plantilla-evaluacion-impacto-derechos-fundamentales-ai-act) (2026-11-23)
 - [Bruselas publica en español cómo avisar de que usas IA: chatbots, vídeos falsos y fotos retocadas](https://jacobruiz.es/noticias/directrices-transparencia-ai-act-articulo-50) (2026-11-16)
 - [Dieciséis países aún no tienen montado quién vigila el AI Act. España, a medias](https://jacobruiz.es/noticias/autoridades-nacionales-ai-act-retraso-paises) (2026-11-11)
