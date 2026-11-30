@@ -6,7 +6,14 @@
   <atom:link href="https://jacobruiz.es/noticias/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Las noticias del Reglamento europeo de inteligencia artificial explicadas para empresas, cada semana.</description>
   <language>es-es</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:54:28 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:17:20 +0000</lastBuildDate>
+  <item>
+    <title>Las reglas europeas del sandbox de IA entran en vigor el 1 de diciembre. Gratis para pymes, pero no para todas</title>
+    <link>https://jacobruiz.es/noticias/sandbox-ia-reglas-europeas-pymes</link>
+    <guid isPermaLink="true">https://jacobruiz.es/noticias/sandbox-ia-reglas-europeas-pymes</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
+    <description>El reglamento que fija cómo funciona un sandbox de IA en la UE entra en vigor el 1 de diciembre. Quién puede entrar, qué cuesta y qué te llevas al salir.</description>
+  </item>
   <item>
     <title>Bruselas enseña la plantilla para evaluar el impacto de la IA en los derechos fundamentales. Quién la rellena</title>
     <link>https://jacobruiz.es/noticias/plantilla-evaluacion-impacto-derechos-fundamentales-ai-act</link>
