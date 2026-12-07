@@ -6,7 +6,14 @@
   <atom:link href="https://jacobruiz.es/noticias/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Las noticias del Reglamento europeo de inteligencia artificial explicadas para empresas, cada semana.</description>
   <language>es-es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 08:17:20 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 20:02:31 +0000</lastBuildDate>
+  <item>
+    <title>La UE prohíbe las apps que desnudan con IA y acaba el margen para marcar lo que genera la IA</title>
+    <link>https://jacobruiz.es/noticias/prohibicion-apps-desnudan-ia-ai-act</link>
+    <guid isPermaLink="true">https://jacobruiz.es/noticias/prohibicion-apps-desnudan-ia-ai-act</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
+    <description>Las apps que desnudan con IA están prohibidas en la UE desde el 2 de diciembre. Qué cambia, qué hace Bruselas y qué revisar si tu empresa usa IA generativa.</description>
+  </item>
   <item>
     <title>Las reglas europeas del sandbox de IA entran en vigor el 1 de diciembre. Gratis para pymes, pero no para todas</title>
     <link>https://jacobruiz.es/noticias/sandbox-ia-reglas-europeas-pymes</link>
