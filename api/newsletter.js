@@ -5,11 +5,13 @@
     si existe y, si no, CONTACTO_WEBHOOK_URL (el mismo del formulario de contacto).
   - Etiquetas que llegan: origen-jacobruiz-es, newsletter-consejo-diario
     y el sitio de la web desde el que se apuntó (newsletter-desde-<lugar>).
+  - Desde /margen (lugar «margen») llega además la etiqueta hoja-margen: el Sistema
+    Advantys manda la hoja MARGEN por email con el flujo «MARGEN · Enviar la hoja».
   - El campo trampa «web» descarta altas de bots sin avisarles.
 */
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const LUGARES = ["portada", "newsletter", "pie", "charlas", "ai-act", "libro"];
+const LUGARES = ["portada", "newsletter", "pie", "charlas", "ai-act", "libro", "margen"];
 
 function traficoSlug(v) {
   return String(v == null ? "" : v).toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 30);
@@ -56,10 +58,10 @@ module.exports = async function handler(req, res) {
     first_name: nombre,
     full_name: nombre,
     email: email,
-    motivo: "Alta en la newsletter «Un consejo al día»",
+    motivo: lugar === "margen" ? "Pide la hoja MARGEN y se apunta a «Un consejo al día»" : "Alta en la newsletter «Un consejo al día»",
     consentimiento_newsletter: "si",
     fecha_consentimiento: new Date().toISOString(),
-    tags: ["origen-jacobruiz-es", "newsletter-consejo-diario", "newsletter-desde-" + lugar].concat(trafico ? ["trafico-" + trafico] : []).join(","),
+    tags: ["origen-jacobruiz-es", "newsletter-consejo-diario", "newsletter-desde-" + lugar].concat(lugar === "margen" ? ["hoja-margen"] : []).concat(trafico ? ["trafico-" + trafico] : []).join(","),
     pagina: clean(body.pagina, 200),
     origen: "web-jacobruiz-es",
     origen_trafico: trafico || "directo"

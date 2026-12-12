@@ -43,6 +43,11 @@
       "permanent": true
     },
     {
+      "source": "/(MARGEN|Margen|hoja-margen|hoja)",
+      "destination": "/margen",
+      "permanent": false
+    },
+    {
       "source": "/consejo",
       "destination": "/newsletter",
       "permanent": false
